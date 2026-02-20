@@ -19,7 +19,7 @@ def extract_subjects(tokens):
 
 
 def intent_detection(message: str)-> dict:
-    print('error found in intent')
+    #print('error found in intent')
     data = message.lower().strip()
     tokens = data.split()
 
@@ -78,9 +78,6 @@ def intent_detection(message: str)-> dict:
     if 'hello' in tokens or 'hi' in tokens or 'hey' in tokens:
         intent_data['intent'] = DEFAULT
         return intent_data
-    
-    if intent_data['intent'] is None:
-        intent_data['intent'] = "LLM_FALLBACK"
 
     
     return intent_data

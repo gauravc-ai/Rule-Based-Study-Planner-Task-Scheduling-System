@@ -6,11 +6,6 @@ weak_weight = 4
 pending_weight = 3
 completed_weight = 2
 
-#print(user_state['user_id'])
-
-'''daily_hours = user_state['user_id']['availability']['study_hours_per_day']
-if daily_hours is None:
-    print('no valid data is given')'''
 
 def calculate_pomodoro(daily_hours):
     if daily_hours < 0 :
@@ -22,7 +17,7 @@ def calculate_pomodoro(daily_hours):
     return pomodoros, extra_minutes
 
 def generate_weekly_plan(user):
-    print('error found in weekly plan')
+    #print('error found in weekly plan')
 
     weekly_plan = {}
     for subject,data in user['progress'].items():
@@ -38,7 +33,7 @@ def generate_weekly_plan(user):
     return weekly_plan 
 
 def generate_daily_plan(weekly_plan,daily_hours):
-    print('error found in daily plan')
+    #print('error found in daily plan')
     daily_plan = []
     daily_available_pomodoro, extra = calculate_pomodoro(daily_hours)
     subject_assigned = 0
@@ -63,7 +58,7 @@ def generate_daily_plan(weekly_plan,daily_hours):
     return daily_plan
 
 def default_plan(user):
-    print('error found in default plan')
+    #print('error found in default plan')
 
     if user.get('progress'):
         return False

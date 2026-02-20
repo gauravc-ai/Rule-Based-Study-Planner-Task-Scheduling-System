@@ -56,6 +56,7 @@ Validation: Pydantic
 
 Architecture: Service-based modular design
 
+
 📌 How the System Works
 
 User sends messages via /chat
@@ -70,7 +71,9 @@ Updated state is persisted back to DB
 
 Response is returned to the user
 
+
 ▶️ How to Run Locally
+
 1️⃣ Clone the repository
 git clone https://github.com/your-username/ai-study-planner-backend.git
 cd ai-study-planner-backend
@@ -88,6 +91,7 @@ python -c "from app.db.init_db import init_db; init_db()"
 
 5️⃣ Run the server
 uvicorn app.main:app --reload
+
 
 🔌 API Endpoint
 POST /chat
@@ -119,6 +123,8 @@ Response
 🔹 Redis for session caching
 
 🔹 Analytics dashboard
+
+
 
 🎯 Why Rule-Based First?
 

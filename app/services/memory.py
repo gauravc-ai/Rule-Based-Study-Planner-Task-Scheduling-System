@@ -1,7 +1,7 @@
 from app.db.models import User
 
-print("memory.py loaded")
-print(dir())
+#print("memory.py loaded")
+#print(dir())
 
 
 def get_user_state(db, user_id, user_name):

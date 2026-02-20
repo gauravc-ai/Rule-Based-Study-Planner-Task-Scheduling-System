@@ -3,7 +3,7 @@ from app.services.config import REVISION_POMODOROS, PENDING_SUBJECT_POMODOROS
 
 
 def progress_update(user, value, subjects):
-    print('error found in progress update')
+    #print('error found in progress update')
     for subject in subjects:
         if subject not in user['progress']:
             continue

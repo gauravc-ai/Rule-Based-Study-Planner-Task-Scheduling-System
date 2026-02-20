@@ -11,7 +11,7 @@ from app.services.planner import (
     default_plan
 )
 from app.services.progress_update import progress_update
-from app.services.llm import call_llm
+
 
 chat_router = APIRouter()
 
@@ -123,15 +123,5 @@ def chat(req: ChatReq, db: Session = Depends(get_db)):
         db.commit()
         return f"Got it 👍 I'll plan for {value} hours daily."
     
-    if intent == "LLM_FALLBACK":
-        reply = call_llm(
-            message=req.message,
-            context={
-                "progress": user.get("progress"),
-                "availability": user.get("availability"),
-            }
-        )
-        return reply
-
 
     return 'i can help you track progress and generate plans'

@@ -15,7 +15,7 @@ KNOWN_SUBJECTS = {'ALGO':['algo', 'algorithm', 'algorithms'],
                   'DS':['ds', 'data structure'],
                   'TOC':['toc', 'theory of computation']}
 
-ALL_SUBJECTS = ['OS','ALGO','EM','DM','DL','COA','APTI','CN','CN','C','DBMS','CD','DS','TOC']
+ALL_SUBJECTS = ['OS','ALGO','EM','DM','DL','COA','APTI','CN','C','DBMS','CD','DS','TOC']
 
 
 
